@@ -1,6 +1,6 @@
 peso_peixes = float(input("Qual o peso da sua carga "))
 peso_maximo = 50
-valor_multa = 10
+valor_multa = 4
 
 if peso_peixes > peso_maximo:
     excesso = peso_peixes - peso_maximo
